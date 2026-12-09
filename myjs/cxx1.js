@@ -1356,24 +1356,7 @@ document.addEventListener("DOMContentLoaded", function() {
          </div> </a> 
        </div> 
       </div> 
-      <div class="url-card col-6  col-sm-6 col-md-4 col-xl-5a col-xxl-7a   " data-category="btn-ystj-1"> 
-       <div class="url-body default"> 
-        <a href="https://dj.kksjw.top/" target="_blank" data-id="4108" class="card no-c  mb-4 site-360" data-toggle="tooltip" data-placement="bottom" title="已支持全网搜，不限于短剧"> 
-         <div class="card-body"> 
-          <div class="url-content d-flex align-items-center"> 
-           <div class="url-img rounded-circle mr-2 d-flex align-items-center justify-content-center"> 
-            <img src="ico/kksjw.png" /> 
-           </div> 
-           <div class="url-info flex-fill"> 
-            <div class="text-sm overflowClip_1"> 
-             <strong>酷看搜剧</strong> 
-            </div> 
-            <p class="overflowClip_1 m-0 text-muted text-xs">短剧资源搜索</p> 
-           </div> 
-          </div> 
-         </div> </a> 
-       </div> 
-      </div> 
+      
       <div class="url-card col-6  col-sm-6 col-md-4 col-xl-5a col-xxl-7a   " data-category="btn-ystj-1"> 
        <div class="url-body default"> 
         <a href="https://libviogroup.github.io/" target="_blank" data-id="4102" class="card no-c  mb-4 site-725" data-toggle="tooltip" data-placement="bottom" title="超清在线视频"> 
@@ -1411,24 +1394,6 @@ document.addEventListener("DOMContentLoaded", function() {
        </div> 
       </div> 
      
-      <div class="url-card col-6  col-sm-6 col-md-4 col-xl-5a col-xxl-7a   " data-category="btn-ystj-1"> 
-       <div class="url-body default"> 
-        <a href="https://www.tdgo.shop/" target="_blank" data-id="4108" class="card no-c  mb-4 site-360" data-toggle="tooltip" data-placement="bottom" title="火车太堵(tdgo.shop)是一个免费在线影院，为广大影迷提供提供无广告无弹窗无删减高最新热播高清电影、电视剧，热门韩剧，美剧在线观看下载，每天更新好看的电影电视剧，尽在火车太堵"> 
-         <div class="card-body"> 
-          <div class="url-content d-flex align-items-center"> 
-           <div class="url-img rounded-circle mr-2 d-flex align-items-center justify-content-center"> 
-            <img src="ico/tdgo.png" /> 
-           </div> 
-           <div class="url-info flex-fill"> 
-            <div class="text-sm overflowClip_1"> 
-             <strong>火车太堵</strong> 
-            </div> 
-            <p class="overflowClip_1 m-0 text-muted text-xs">全网蓝光极速观影</p> 
-           </div> 
-          </div> 
-         </div> </a> 
-       </div> 
-      </div> 
       
       <div class="url-card col-6  col-sm-6 col-md-4 col-xl-5a col-xxl-7a   " data-category="btn-ystj-1"> 
        <div class="url-body default"> 
