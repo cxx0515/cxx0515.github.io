@@ -1413,26 +1413,6 @@ document.addEventListener("DOMContentLoaded", function() {
          </div> </a> 
        </div> 
       </div> 
-        
-      
-      <div class="url-card col-6  col-sm-6 col-md-4 col-xl-5a col-xxl-7a   " data-category="btn-ystj-1"> 
-       <div class="url-body default"> 
-        <a href="http://www.xunbody.com/" target="_blank" data-id="4110" class="card no-c  mb-4 site-12" data-toggle="tooltip" data-placement="bottom" title="迅雷影视"> 
-         <div class="card-body"> 
-          <div class="url-content d-flex align-items-center"> 
-           <div class="url-img rounded-circle mr-2 d-flex align-items-center justify-content-center"> 
-            <img src="ico/xb.png" /> 
-           </div> 
-           <div class="url-info flex-fill"> 
-            <div class="text-sm overflowClip_1"> 
-             <strong>迅播影院</strong> 
-            </div> 
-            <p class="overflowClip_1 m-0 text-muted text-xs">迅雷影视</p> 
-           </div> 
-          </div> 
-         </div> </a> 
-       </div> 
-      </div> 
       <div class="url-card col-6  col-sm-6 col-md-4 col-xl-5a col-xxl-7a   " data-category="btn-ystj-1"> 
        <div class="url-body default"> 
         <a href="https://tv.cctv.com/live/index.shtml" target="_blank" data-id="4111" class="card no-c  mb-4 site-12" data-toggle="tooltip" data-placement="bottom" title="CCTV节目官网_央视网"> 
